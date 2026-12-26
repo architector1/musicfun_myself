@@ -8,10 +8,11 @@ export function ManePage() {
     const {selectedTrackId, onTrackSelect} = useTrackSelection()
 
     return <>
-        <PageTitle value='MusicFun' />
+        <PageTitle value='Musicfun Player' />
         <Playlist selectedTrackId={selectedTrackId} 
         handleClickSelect={onTrackSelect}
         />
+        <hr style={{width: '100%'}}/>
         <TrackDetails selectedTrackId={selectedTrackId}/>
 
     </>
